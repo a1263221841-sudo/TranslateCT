@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>images/clear.png</file>
+        <file>images/logo.png</file>
+        <file>images/logotest.ico</file>
+        <file>images/OK.png</file>
+    </qresource>
+</RCC>
